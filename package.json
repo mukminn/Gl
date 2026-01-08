@@ -1,0 +1,17 @@
+{
+  "name": "galactica-vesting-claim",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "web3": "^4.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.8"
+  }
+}
