@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Galactica Vesting Claim Tool
 
 Tool web ringan untuk claim token vesting di Galactica Network.
@@ -55,3 +56,6 @@ Default contract address: `0x80BCB71F63f11344F5483d108374fa394A587AbE`
 - Tool ini menggunakan data simulasi untuk demo
 - Untuk production, sesuaikan dengan contract ABI yang sebenarnya
 - Pastikan MetaMask terinstall di browser
+=======
+# Gl
+>>>>>>> 3be70f213a8d2cae5e756020fb4a451d23fd223f
